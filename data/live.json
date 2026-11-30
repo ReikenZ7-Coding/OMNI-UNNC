@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T18:52:04.138Z",
+ "updatedAt": "2026-11-30T15:19:20.749Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -28,6 +28,18 @@
   }
  ],
  "news": [
+  {
+   "id": "7a423e39-0977-469e-8fc8-bb9eac112549",
+   "kind": "news",
+   "title": "UNNC expands research excellence with new postdoctoral research station in Mechanical Engineering",
+   "date": "2026-11-28",
+   "organiser": "UNNC News",
+   "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=7a423e39-0977-469e-8fc8-bb9eac112549&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Press-release/20261022-The-Worlds-Top-2-Scientists/The-World's-Top-2-Scientists.jpg.xd1f2ba58.jpg",
+   "source": "news",
+   "lang": "en",
+   "titleZh": "获批！宁诺新增机械工程博士后科研流动站"
+  },
   {
    "id": "netease-unnc-x97xb",
    "kind": "news",
@@ -448,8 +460,7 @@
    "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=5e753266-65fd-481f-9eb3-79edeb2c9a2c&language=en-GB",
    "image": "https://www.nottingham.edu.cn/image-library/Press-release/20261017Further-Study-Fair/Further-Study-Fair-image1.xe790ba0b.jpg",
    "source": "news",
-   "lang": "en",
-   "titleZh": "北大、上交、新国立等名校都来宁诺了！百余位院校代表面对面聊“双轨升学”"
+   "lang": "en"
   },
   {
    "id": "93035dce-4424-4177-ae5d-14c0ca8d4980",
@@ -472,17 +483,6 @@
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
-  },
-  {
-   "id": "e81b45b0-0284-45a6-a010-fc9d6b219edf",
-   "kind": "news",
-   "title": "UNNC team’s 3D-printed ceramic jewellery design shines at the Red Dot Award: Design Concept 2026",
-   "date": "2026-10-15",
-   "organiser": "UNNC News",
-   "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=e81b45b0-0284-45a6-a010-fc9d6b219edf&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Press-release/20251018-Red-Dot-Awards/Red-Dot-Awards-image1.x69160611.jpg",
-   "source": "news",
-   "lang": "en"
   },
   {
    "id": "netease-unnc-18lm1vv",
