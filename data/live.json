@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T15:19:20.749Z",
+ "updatedAt": "2026-12-02T02:05:26.540Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -1105,6 +1105,17 @@
   }
  ],
  "feeds": [
+  {
+   "id": "fl3t7md",
+   "kind": "notice",
+   "title": "Teaching Fellow in Computer Science (184781)",
+   "date": "2026-12-01",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184781",
+   "organiser": "UNNC jobs (academic)",
+   "topic": "careers",
+   "via": "web",
+   "source": "feed-unnc-jobs-academic"
+  },
   {
    "id": "f1knf8ia",
    "kind": "notice",
