@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T02:05:26.540Z",
+ "updatedAt": "2026-12-03T00:19:48.426Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -28,6 +28,17 @@
   }
  ],
  "news": [
+  {
+   "id": "netease-unnc-1r65f9n",
+   "kind": "news",
+   "title": "五周“赚”44.6万美元！宁诺学子获彭博全球交易挑战赛中国内地第一、全球第七",
+   "date": "2026-12-02",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LD5V2KBD05369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
   {
    "id": "7a423e39-0977-469e-8fc8-bb9eac112549",
    "kind": "news",
@@ -570,17 +581,6 @@
    "date": "2026-10-08",
    "organiser": "宁波诺丁汉大学 · 网易号",
    "url": "https://www.163.com/dy/article/L8O9V3GL05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
-   "id": "netease-unnc-bhf4ec",
-   "kind": "news",
-   "title": "摘银！宁诺新生在这场国内规模最大国家级赛事中再创佳绩",
-   "date": "2026-10-07",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L8LHT25D05369NFG.html",
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
