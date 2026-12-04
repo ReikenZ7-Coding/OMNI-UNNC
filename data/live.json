@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T00:19:48.426Z",
+ "updatedAt": "2026-12-04T01:26:42.709Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -29,6 +29,17 @@
  ],
  "news": [
   {
+   "id": "netease-unnc-l0umhc",
+   "kind": "news",
+   "title": "阿里、北京广电、清华、深圳湾实验室、腾讯、字节...... 宁诺学生将实习地图铺到了哪里?",
+   "date": "2026-12-03",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LD8ML8GA05369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
+  {
    "id": "netease-unnc-1r65f9n",
    "kind": "news",
    "title": "五周“赚”44.6万美元！宁诺学子获彭博全球交易挑战赛中国内地第一、全球第七",
@@ -50,6 +61,18 @@
    "source": "news",
    "lang": "en",
    "titleZh": "获批！宁诺新增机械工程博士后科研流动站"
+  },
+  {
+   "id": "a6998718-17dd-40b4-948c-b1165e1cad53",
+   "kind": "news",
+   "title": "Field Trip Summary for ABEE4083 Eco- and Smart Cities",
+   "date": "2026-11-27",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=a6998718-17dd-40b4-948c-b1165e1cad53&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/PGT-Urbanism-1.x63ea2da4.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "ABEE4083 生态与智慧城市课程实地考察总结"
   },
   {
    "id": "netease-unnc-x97xb",
@@ -575,17 +598,6 @@
    "titleZh": "国赛三等奖！宁诺理工学院本科生团队在全国大学生化工设计竞赛中斩获佳绩"
   },
   {
-   "id": "netease-unnc-1yhzzax",
-   "kind": "news",
-   "title": "升学展倒计时！芝大、新国立、北大、复旦、曼大…100+世界名校招生官来宁诺了",
-   "date": "2026-10-08",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L8O9V3GL05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
    "id": "ae5b433c-e1e0-4aaf-8c65-d570bef47359",
    "kind": "news",
    "title": "UNNC and Preh Joyson Establish the Joint Intelligent Automotive Technology Excellence Talent Internship and Training Base",
@@ -696,17 +708,6 @@
    "date": "2026-05-18",
    "organiser": "Faculty of Humanities and Social Sciences",
    "url": "https://www.nottingham.edu.cn/en/Humanities-and-Social-Sciences/News/Article.aspx?id=7a2fbca2-5b6d-4c3d-9c41-efd282680a5f&language=en-GB",
-   "image": "",
-   "source": "fhss-news",
-   "lang": "en"
-  },
-  {
-   "id": "0057a920-5349-45d5-9143-e9c8ae08fa77",
-   "kind": "news",
-   "title": "Colombian Ambassador and Acclaimed Director Sergio Cabrera Inspires Dialogue at UNNC",
-   "date": "2026-04-13",
-   "organiser": "Faculty of Humanities and Social Sciences",
-   "url": "https://www.nottingham.edu.cn/en/Humanities-and-Social-Sciences/News/Article.aspx?id=0057a920-5349-45d5-9143-e9c8ae08fa77&language=en-GB",
    "image": "",
    "source": "fhss-news",
    "lang": "en"
