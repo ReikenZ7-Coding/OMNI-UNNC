@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T01:26:42.709Z",
+ "updatedAt": "2026-12-04T13:37:42.012Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -29,6 +29,17 @@
  ],
  "news": [
   {
+   "id": "netease-unnc-112bslf",
+   "kind": "news",
+   "title": "联合国报告重磅发布！宁诺主编，打通东盟绿色投融资 “最后一公里”",
+   "date": "2026-12-04",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LDB56AGC05369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
+  {
    "id": "netease-unnc-l0umhc",
    "kind": "news",
    "title": "阿里、北京广电、清华、深圳湾实验室、腾讯、字节...... 宁诺学生将实习地图铺到了哪里?",
@@ -38,6 +49,18 @@
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
+  },
+  {
+   "id": "5c0239dd-ea86-43df-8030-d58257255b37",
+   "kind": "news",
+   "title": "UNNC students rank seventh globally in Bloomberg Global Trading Challenge 2026",
+   "date": "2026-12-02",
+   "organiser": "UNNC News",
+   "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=5c0239dd-ea86-43df-8030-d58257255b37&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Press-release/20261202Bloomberg-Global-Trading-Challenge/Bloomberg-Challenge-image2.x8666ac61.jpg",
+   "source": "news",
+   "lang": "en",
+   "titleZh": "五周“赚”44.6万美元！宁诺学子获彭博全球交易挑战赛中国内地第一、全球第七"
   },
   {
    "id": "netease-unnc-1r65f9n",
@@ -482,18 +505,6 @@
    "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=aa8d098e-a123-4c1e-9722-6a9ed6022b34&language=en-GB",
    "image": "https://www.nottingham.edu.cn/image-library/Press-release/20261018Engineering-Vibration-Conference/International-Engineering-Vibration-Conference-image1.x29b5e5df.png",
    "source": "news",
-   "lang": "en",
-   "titleZh": "这场国际大会首次来华，云集300多位专家及院士，就在宁诺"
-  },
-  {
-   "id": "5e753266-65fd-481f-9eb3-79edeb2c9a2c",
-   "kind": "news",
-   "title": "Top universities meet UNNC students on campus at Further Study Fair",
-   "date": "2026-10-17",
-   "organiser": "UNNC News",
-   "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=5e753266-65fd-481f-9eb3-79edeb2c9a2c&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Press-release/20261017Further-Study-Fair/Further-Study-Fair-image1.xe790ba0b.jpg",
-   "source": "news",
    "lang": "en"
   },
   {
@@ -570,17 +581,6 @@
    "date": "2026-10-10",
    "organiser": "宁波诺丁汉大学 · 网易号",
    "url": "https://www.163.com/dy/article/L8T3QFTA05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
-   "id": "netease-unnc-1dil60l",
-   "kind": "news",
-   "title": "硕士招生 | 宁波诺丁汉大学2027年硕士研究生申请开放",
-   "date": "2026-10-09",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L8QN188205369NFG.html",
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
