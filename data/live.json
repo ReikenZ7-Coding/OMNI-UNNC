@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T13:37:42.012Z",
+ "updatedAt": "2026-12-07T01:29:21.553Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -11,18 +11,6 @@
    "organiser": "Faculty of Science and Engineering",
    "url": "https://www.nottingham.edu.cn/en/science-engineering/Events/Event.aspx?id=650acb1d-25ab-43fc-a5bd-1e2c2aac61e3&language=en-GB",
    "image": "https://www.nottingham.edu.cn/image-library/Department-Events/Engineering/3rd-Loctek-UoN-Campus-Innovation-Design-Competition-thumbnail.x7e0798ed.jpg",
-   "source": "fse-events",
-   "lang": "en"
-  },
-  {
-   "id": "fa9c201b-dd32-4484-9356-6930bad603c7",
-   "title": "The 2nd International Conference on Data Science and Edge Computing",
-   "start": "2026-12-04T00:00",
-   "end": "2026-12-06T23:59",
-   "location": "UNNC",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/Events/Event.aspx?id=fa9c201b-dd32-4484-9356-6930bad603c7&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-Events/Engineering/ICDSEC-new.xb26bf4ad.jpg",
    "source": "fse-events",
    "lang": "en"
   }
