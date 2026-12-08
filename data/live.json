@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T01:29:21.553Z",
+ "updatedAt": "2026-12-08T00:00:24.374Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -16,6 +16,17 @@
   }
  ],
  "news": [
+  {
+   "id": "netease-unnc-1rf71h8",
+   "kind": "news",
+   "title": "用 AI 竞速死神！宁诺助力120抢抓急救黄金时间，复苏成功率翻3倍",
+   "date": "2026-12-07",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LDIQPHM005369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
   {
    "id": "netease-unnc-112bslf",
    "kind": "news",
@@ -558,17 +569,6 @@
    "date": "2026-10-12",
    "organiser": "宁波诺丁汉大学 · 网易号",
    "url": "https://www.163.com/dy/article/L92DRLGG05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
-   "id": "netease-unnc-1t0gav2",
-   "kind": "news",
-   "title": "借鉴中国千年治水智慧，宁诺外籍博士生为城市降温寻解！斩获2026年度河流大使",
-   "date": "2026-10-10",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L8T3QFTA05369NFG.html",
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
