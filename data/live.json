@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T10:50:00.959Z",
+ "updatedAt": "2026-12-08T22:19:45.036Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -417,6 +417,17 @@
    "lang": "zh"
   },
   {
+   "id": "2f33dd65-4795-4920-9b70-55bc3f3e6bd5",
+   "kind": "news",
+   "title": "2026 World Young Scientist Summit (WYSS2026)",
+   "date": "2026-10-25",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=2f33dd65-4795-4920-9b70-55bc3f3e6bd5&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Research-Centres/AIRI/News-WYSS-2026-768x432.xa2a0f961.jpg",
+   "source": "campus-news",
+   "lang": "en"
+  },
+  {
    "id": "netease-unnc-3effd4",
    "kind": "news",
    "title": "废料爆改！宁诺本科生参与企业研发项目，作品获金奖",
@@ -685,17 +696,6 @@
    "date": "2026-06-19",
    "organiser": "Faculty of Humanities and Social Sciences",
    "url": "https://www.nottingham.edu.cn/en/Humanities-and-Social-Sciences/News/Article.aspx?id=4ceea146-1e96-4461-9615-7917423eb80b&language=en-GB",
-   "image": "",
-   "source": "fhss-news",
-   "lang": "en"
-  },
-  {
-   "id": "7a2fbca2-5b6d-4c3d-9c41-efd282680a5f",
-   "kind": "news",
-   "title": "Leading Economists Gather at UNNC to Explore Common Prosperity and New Quality Productive Forces at CAER Inaugural Conference",
-   "date": "2026-05-18",
-   "organiser": "Faculty of Humanities and Social Sciences",
-   "url": "https://www.nottingham.edu.cn/en/Humanities-and-Social-Sciences/News/Article.aspx?id=7a2fbca2-5b6d-4c3d-9c41-efd282680a5f&language=en-GB",
    "image": "",
    "source": "fhss-news",
    "lang": "en"
