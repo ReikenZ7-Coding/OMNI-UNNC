@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T22:19:45.036Z",
+ "updatedAt": "2026-12-09T22:21:41.291Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -16,6 +16,30 @@
   }
  ],
  "news": [
+  {
+   "id": "920d46de-ab75-4872-994f-03caa1370fb5",
+   "kind": "news",
+   "title": "Dr Chiew-Foong Kwong elected IET Fellow",
+   "date": "2026-12-08",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=920d46de-ab75-4872-994f-03caa1370fb5&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/CF-FIET1.x7bf1cc1b.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "Chiew-Foong Kwong博士当选IET会士，并出任国际评审主席"
+  },
+  {
+   "id": "467abe56-fb32-4f62-8797-2062722f1ca2",
+   "kind": "news",
+   "title": "UNNC and Zhonggong Gaoyuan Unveil Joint Laboratory of Advanced Autonomous Driving Testing Technology",
+   "date": "2026-12-07",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=467abe56-fb32-4f62-8797-2062722f1ca2&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/Zhonggong-Gaoyuan2.x77d71ba9.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "京甬科研新通道：“宁诺-中公高远”自动驾驶测试联合实验室揭牌"
+  },
   {
    "id": "netease-unnc-1rf71h8",
    "kind": "news",
@@ -40,6 +64,18 @@
    "titleZh": "联合国报告重磅发布！宁诺主编，打通东盟绿色投融资 “最后一公里”"
   },
   {
+   "id": "417434e2-abdf-498b-9a0e-bc75d28986ea",
+   "kind": "news",
+   "title": "Deepening the Joint Doctoral Training Partnership between the University of Nottingham Ningbo China and IGSNRR, CAS",
+   "date": "2026-12-04",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=417434e2-abdf-498b-9a0e-bc75d28986ea&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/IGSNRR-CAS3.xcc512a6e.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "宁诺与中科院地理所深化博士联培，成立创新中心并签署战略合作协议"
+  },
+  {
    "id": "netease-unnc-112bslf",
    "kind": "news",
    "title": "联合国报告重磅发布！宁诺主编，打通东盟绿色投融资 “最后一公里”",
@@ -49,6 +85,18 @@
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
+  },
+  {
+   "id": "8ca01dbd-cc63-4349-85d0-b43ecb0c3d34",
+   "kind": "news",
+   "title": "A Look Back at the Zoumatang Autumn Harvest Gathering",
+   "date": "2026-12-03",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=8ca01dbd-cc63-4349-85d0-b43ecb0c3d34&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/Zoumatang-Autumn-Harvest-Gathering3.x2781d50e.jpeg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "中外学子走进走马塘：访百年老字号、探进士古村、亲手打年糕，一场沉浸式宁波文化实践"
   },
   {
    "id": "netease-unnc-l0umhc",
@@ -141,6 +189,18 @@
    "source": "news",
    "lang": "en",
    "titleZh": "以高水平开放教育连接中英！宁诺执行校长出席中英大学校长对话会，分享“宁诺实践”"
+  },
+  {
+   "id": "5d7f68ad-d9b1-4cbc-b4ae-662a1a75a6fe",
+   "kind": "news",
+   "title": "UNNC hold the 2nd International Symposium on Three-Phase Flow Modelling and Simulation",
+   "date": "2026-11-25",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=5d7f68ad-d9b1-4cbc-b4ae-662a1a75a6fe&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/TPFMS-2026-1.x74d9abf2.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "中德荷法多国学者齐聚宁诺，第二届三相流建模与仿真国际研讨会（TPFMS 2026）成功举办"
   },
   {
    "id": "netease-unnc-1v16fs0",
@@ -265,6 +325,18 @@
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
+  },
+  {
+   "id": "ee0a3cbb-dcc8-4352-9dde-05c0e2f2603f",
+   "kind": "news",
+   "title": "From Curiosity to Capability: FoSE hosts third UG & PGT Research Showcase",
+   "date": "2026-11-12",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=ee0a3cbb-dcc8-4352-9dde-05c0e2f2603f&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/third-UG-PGT-Research-Showcase1.x72dc1b07.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "AI导航、医疗大模型、航空燃料……宁诺理工580名学生的科研首秀，藏着应对未来挑战的答案"
   },
   {
    "id": "3447147d-9a36-41f8-a00e-7a5752c34b3f",
@@ -417,17 +489,6 @@
    "lang": "zh"
   },
   {
-   "id": "2f33dd65-4795-4920-9b70-55bc3f3e6bd5",
-   "kind": "news",
-   "title": "2026 World Young Scientist Summit (WYSS2026)",
-   "date": "2026-10-25",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=2f33dd65-4795-4920-9b70-55bc3f3e6bd5&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Research-Centres/AIRI/News-WYSS-2026-768x432.xa2a0f961.jpg",
-   "source": "campus-news",
-   "lang": "en"
-  },
-  {
    "id": "netease-unnc-3effd4",
    "kind": "news",
    "title": "废料爆改！宁诺本科生参与企业研发项目，作品获金奖",
@@ -465,33 +526,22 @@
    "kind": "news",
    "title": "34 FoSE UG student teams awarded in mathematical modeling contest",
    "date": "2026-10-21",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=c1a3b5aa-b8e0-4759-8065-4ffaf5fe0661&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/mathematical-modeling3.xb667baa8.jpg",
-   "source": "campus-news",
+   "organiser": "Faculty of Science and Engineering",
+   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=c1a3b5aa-b8e0-4759-8065-4ffaf5fe0661&language=en-GB",
+   "image": "",
+   "source": "fse-news",
    "lang": "en",
    "titleZh": "省赛捷报！宁诺理工34支队伍在数学建模竞赛中斩获佳绩，背后有这支“导师团”"
-  },
-  {
-   "id": "0481087b-0d7a-437c-8e60-3291d618b5c2",
-   "kind": "news",
-   "title": "Civil Engineering Students Visit New Ningbo Olympic Sports Centre Construction Site",
-   "date": "2026-10-21",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=0481087b-0d7a-437c-8e60-3291d618b5c2&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/New-Ningbo-Olympic-Sports-Centre-Construction-Site-Visiting2.x0be2157b.jpg",
-   "source": "campus-news",
-   "lang": "en"
   },
   {
    "id": "ddc78870-8ebc-4977-8a63-0f6404aac248",
    "kind": "news",
    "title": "UNNC Hosts Premier International Engineering Vibration Conference in China for the First Time",
    "date": "2026-10-20",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=ddc78870-8ebc-4977-8a63-0f6404aac248&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/ICoEV2.x9a86269d.jpg",
-   "source": "campus-news",
+   "organiser": "Faculty of Science and Engineering",
+   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=ddc78870-8ebc-4977-8a63-0f6404aac248&language=en-GB",
+   "image": "",
+   "source": "fse-news",
    "lang": "en",
    "titleZh": "院士领衔、全球学者云集：这场工程振动国际大会首次来华，为何选择宁诺？"
   },
@@ -516,17 +566,6 @@
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
-  },
-  {
-   "id": "93035dce-4424-4177-ae5d-14c0ca8d4980",
-   "kind": "news",
-   "title": "Bridging Languages, Embracing a Shared Tomorrow — The 10th Anniversary Celebration of Nottingham Confucius Institute China Ningbo Branch",
-   "date": "2026-10-17",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=93035dce-4424-4177-ae5d-14c0ca8d4980&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Confucius-Institute/20261018-10th-anniversary/10.x55b0a595.jpg",
-   "source": "campus-news",
-   "lang": "en"
   },
   {
    "id": "netease-unnc-15bdai5",
@@ -587,26 +626,13 @@
   {
    "id": "3fc0c26c-9d10-4404-8d45-a5990a7824a0",
    "kind": "news",
-   "title": "UNNC undergraduates win national Third Prize in the National Chemical Engineering Design Competition",
+   "title": "国赛三等奖！宁诺理工学院本科生团队在全国大学生化工设计竞赛中斩获佳绩",
    "date": "2026-10-08",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=3fc0c26c-9d10-4404-8d45-a5990a7824a0&language=en-GB",
+   "organiser": "理工学院",
+   "url": "https://www.nottingham.edu.cn/cn/science-engineering/news/article.aspx?id=3fc0c26c-9d10-4404-8d45-a5990a7824a0&language=zh",
    "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "国赛三等奖！宁诺理工学院本科生团队在全国大学生化工设计竞赛中斩获佳绩"
-  },
-  {
-   "id": "ae5b433c-e1e0-4aaf-8c65-d570bef47359",
-   "kind": "news",
-   "title": "UNNC and Preh Joyson Establish the Joint Intelligent Automotive Technology Excellence Talent Internship and Training Base",
-   "date": "2026-07-09",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=ae5b433c-e1e0-4aaf-8c65-d570bef47359&language=en-GB",
-   "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "产研携手赋能汽车产业，普瑞均胜与宁诺共建汽车智能技术卓越人才实习实训基地"
+   "source": "cn-fse-news",
+   "lang": "zh"
   },
   {
    "id": "edaaefc7-5ff9-4ccf-9762-f5ed84251599",
@@ -620,54 +646,6 @@
    "lang": "en"
   },
   {
-   "id": "7b1346db-291b-4c58-ac3d-97e1970be28e",
-   "kind": "news",
-   "title": "UNNC Partners with Minth Group: Launching Dual Industry-Education Integration and Master's Internship Programmes",
-   "date": "2026-07-07",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=7b1346db-291b-4c58-ac3d-97e1970be28e&language=en-GB",
-   "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "全球汽车外饰龙头敏实集团与宁诺签约，产教融合与硕士实习项目双落地"
-  },
-  {
-   "id": "2fc22913-c41e-4d5a-9415-4247ce977815",
-   "kind": "news",
-   "title": "UNNC Hosts Research Conference on Thermal Management for High-Power Electronics",
-   "date": "2026-07-02",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=2fc22913-c41e-4d5a-9415-4247ce977815&language=en-GB",
-   "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "聚焦高功率电子器件热管理前沿，宁波诺丁汉大学成功举办专题研究会议"
-  },
-  {
-   "id": "fe8426af-d823-4896-9b60-83afc21f8d8c",
-   "kind": "news",
-   "title": "Bridging Tech and Tradition: CPE-POWERENG26 Wraps Up with a Cultural Splendor at UNNC",
-   "date": "2026-07-02",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=fe8426af-d823-4896-9b60-83afc21f8d8c&language=en-GB",
-   "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "科技与传统交融：CPE-POWERENG26在宁波诺丁汉大学圆满落幕，尽显文化魅力"
-  },
-  {
-   "id": "051c6cf5-721f-47b2-ac3b-2fea52966515",
-   "kind": "news",
-   "title": "A Two-Way Commitment: UNNC FoSE and Joyson Electronics Exchange Visits on the Same Day, Strengthening Industry-Academia Collaboration",
-   "date": "2026-07-01",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=051c6cf5-721f-47b2-ac3b-2fea52966515&language=en-GB",
-   "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "双向奔赴！全球汽车电子龙头均胜电子与宁诺理工学院同日互访，共筑产教融合新标杆"
-  },
-  {
    "id": "045aa806-6f09-45a9-bf18-3830a16ffff7",
    "kind": "news",
    "title": "School of Economics Hosts International Conference on Behaviour, Experiments and Health",
@@ -679,23 +657,34 @@
    "lang": "en"
   },
   {
-   "id": "2e4d5939-1dd3-4247-b60a-4c907d713217",
-   "kind": "news",
-   "title": "第八届理工学院硕博研究生科研汇展顺利举办 首次增设科研模型展示环节",
-   "date": "2026-06-22",
-   "organiser": "理工学院",
-   "url": "https://www.nottingham.edu.cn/cn/science-engineering/news/article.aspx?id=2e4d5939-1dd3-4247-b60a-4c907d713217&language=zh",
-   "image": "",
-   "source": "cn-fse-news",
-   "lang": "zh"
-  },
-  {
    "id": "4ceea146-1e96-4461-9615-7917423eb80b",
    "kind": "news",
    "title": "CeDEx China hosts Workshop on Discrete Mathematics, Game Theory and Optimisation",
    "date": "2026-06-19",
    "organiser": "Faculty of Humanities and Social Sciences",
    "url": "https://www.nottingham.edu.cn/en/Humanities-and-Social-Sciences/News/Article.aspx?id=4ceea146-1e96-4461-9615-7917423eb80b&language=en-GB",
+   "image": "",
+   "source": "fhss-news",
+   "lang": "en"
+  },
+  {
+   "id": "7a2fbca2-5b6d-4c3d-9c41-efd282680a5f",
+   "kind": "news",
+   "title": "Leading Economists Gather at UNNC to Explore Common Prosperity and New Quality Productive Forces at CAER Inaugural Conference",
+   "date": "2026-05-18",
+   "organiser": "Faculty of Humanities and Social Sciences",
+   "url": "https://www.nottingham.edu.cn/en/Humanities-and-Social-Sciences/News/Article.aspx?id=7a2fbca2-5b6d-4c3d-9c41-efd282680a5f&language=en-GB",
+   "image": "",
+   "source": "fhss-news",
+   "lang": "en"
+  },
+  {
+   "id": "0057a920-5349-45d5-9143-e9c8ae08fa77",
+   "kind": "news",
+   "title": "Colombian Ambassador and Acclaimed Director Sergio Cabrera Inspires Dialogue at UNNC",
+   "date": "2026-04-13",
+   "organiser": "Faculty of Humanities and Social Sciences",
+   "url": "https://www.nottingham.edu.cn/en/Humanities-and-Social-Sciences/News/Article.aspx?id=0057a920-5349-45d5-9143-e9c8ae08fa77&language=en-GB",
    "image": "",
    "source": "fhss-news",
    "lang": "en"
