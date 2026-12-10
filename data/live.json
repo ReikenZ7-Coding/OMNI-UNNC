@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T22:21:41.291Z",
+ "updatedAt": "2026-12-10T10:46:37.800Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -16,6 +16,17 @@
   }
  ],
  "news": [
+  {
+   "id": "netease-unnc-ynpjv3",
+   "kind": "news",
+   "title": "复习季搭子准时上线！宁诺减压周和你一起get幸福配方",
+   "date": "2026-12-10",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LDQ97LIB05369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
   {
    "id": "920d46de-ab75-4872-994f-03caa1370fb5",
    "kind": "news",
@@ -611,17 +622,6 @@
    "source": "fse-news",
    "lang": "en",
    "titleZh": "聚焦生物交叉研究，宁诺理工博士生在宁波研究生学术节中脱颖而出"
-  },
-  {
-   "id": "netease-unnc-1ax6niq",
-   "kind": "news",
-   "title": "中国首个全球冠军！宁诺方案教AI“看懂”手术，推动医疗机器人发展",
-   "date": "2026-10-12",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L92DRLGG05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
   },
   {
    "id": "3fc0c26c-9d10-4404-8d45-a5990a7824a0",
