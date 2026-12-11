@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T10:46:37.800Z",
+ "updatedAt": "2026-12-11T21:20:24.436Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -16,6 +16,17 @@
   }
  ],
  "news": [
+  {
+   "id": "netease-unnc-1v6qice",
+   "kind": "news",
+   "title": "“当AI没那么精确，反而更有用” 宁诺执行校长在这场顶会给出反潮流答案",
+   "date": "2026-12-11",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LDT1JRGC05369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
   {
    "id": "netease-unnc-ynpjv3",
    "kind": "news",
@@ -585,17 +596,6 @@
    "date": "2026-10-16",
    "organiser": "宁波诺丁汉大学 · 网易号",
    "url": "https://www.163.com/dy/article/L9CUG5SD05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
-   "id": "netease-unnc-18lm1vv",
-   "kind": "news",
-   "title": "颠覆宝石镶嵌，宁诺珠宝设计获国际大奖！",
-   "date": "2026-10-15",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L9A74QNP05369NFG.html",
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
