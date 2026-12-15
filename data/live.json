@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T21:20:24.436Z",
+ "updatedAt": "2026-12-15T05:37:51.197Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -175,8 +175,7 @@
    "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=a6998718-17dd-40b4-948c-b1165e1cad53&language=en-GB",
    "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/PGT-Urbanism-1.x63ea2da4.jpg",
    "source": "campus-news",
-   "lang": "en",
-   "titleZh": "ABEE4083 生态与智慧城市课程实地考察总结"
+   "lang": "en"
   },
   {
    "id": "netease-unnc-x97xb",
@@ -496,8 +495,7 @@
    "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=b978e42e-f59e-4543-9ef2-1c7bc565d543&language=en-GB",
    "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/Qushan-Island-Exploration.xee1cb361.jpg",
    "source": "campus-news",
-   "lang": "en",
-   "titleZh": "Design Studio 3A 学生通过实地考察探索衢山岛的未来"
+   "lang": "en"
   },
   {
    "id": "netease-unnc-15y1rim",
