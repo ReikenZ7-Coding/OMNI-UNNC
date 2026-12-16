@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T05:37:51.197Z",
+ "updatedAt": "2026-12-16T01:32:06.906Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -16,6 +16,17 @@
   }
  ],
  "news": [
+  {
+   "id": "netease-unnc-15ch2km",
+   "kind": "news",
+   "title": "当大学生的烦恼，遇见小学生的答案 | 宁诺减压周把“幸福配方”带进甬城",
+   "date": "2026-12-15",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LE7EBGJ105369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
   {
    "id": "netease-unnc-1v6qice",
    "kind": "news",
@@ -175,7 +186,8 @@
    "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=a6998718-17dd-40b4-948c-b1165e1cad53&language=en-GB",
    "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/PGT-Urbanism-1.x63ea2da4.jpg",
    "source": "campus-news",
-   "lang": "en"
+   "lang": "en",
+   "titleZh": "ABEE4083 生态与智慧城市课程实地考察总结"
   },
   {
    "id": "netease-unnc-x97xb",
@@ -495,7 +507,8 @@
    "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=b978e42e-f59e-4543-9ef2-1c7bc565d543&language=en-GB",
    "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/Qushan-Island-Exploration.xee1cb361.jpg",
    "source": "campus-news",
-   "lang": "en"
+   "lang": "en",
+   "titleZh": "Design Studio 3A 学生通过实地考察探索衢山岛的未来"
   },
   {
    "id": "netease-unnc-15y1rim",
@@ -583,17 +596,6 @@
    "date": "2026-10-19",
    "organiser": "宁波诺丁汉大学 · 网易号",
    "url": "https://www.163.com/dy/article/L9KK2UQ005369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
-   "id": "netease-unnc-15bdai5",
-   "kind": "news",
-   "title": "十年了，它是中国境内唯一的一所，就在宁诺！",
-   "date": "2026-10-16",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L9CUG5SD05369NFG.html",
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
