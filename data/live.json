@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T01:32:06.906Z",
+ "updatedAt": "2026-12-16T12:54:23.470Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -17,6 +17,17 @@
  ],
  "news": [
   {
+   "id": "netease-unnc-1tg2621",
+   "kind": "news",
+   "title": "宁波诺丁汉大学全球案例中心入选省、市级智库名单",
+   "date": "2026-12-16",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LE9S7R7C05369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
+  {
    "id": "netease-unnc-15ch2km",
    "kind": "news",
    "title": "当大学生的烦恼，遇见小学生的答案 | 宁诺减压周把“幸福配方”带进甬城",
@@ -28,6 +39,42 @@
    "lang": "zh"
   },
   {
+   "id": "761a45d2-79e1-428f-9171-9d8dd50719c3",
+   "kind": "news",
+   "title": "UNNC Brings Hands-On Science and a Formula Student Race Car to Yinzhou High School",
+   "date": "2026-12-14",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=761a45d2-79e1-428f-9171-9d8dd50719c3&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/UNNC-Brings-Hands-On-Science-and-a-Formula-Student-Race-Car-to-Yinzhou-High-School.x09f0daea.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "把大学实验室“搬”进中学：宁诺科博进校园，为鄞州学子带来科学启蒙"
+  },
+  {
+   "id": "039f8b50-213d-48fb-b8e1-e4e691241bc6",
+   "kind": "news",
+   "title": "UNNC Provost challenges conventional thinking on AI at major international conference",
+   "date": "2026-12-11",
+   "organiser": "UNNC News",
+   "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=039f8b50-213d-48fb-b8e1-e4e691241bc6&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Press-release/20261211WAIC-HONG-KONG-Global-AI-Conference/2027-WAIC-HONG-KONG-Global-AI-Conference.xc7cac41f.jpg",
+   "source": "news",
+   "lang": "en",
+   "titleZh": "“当AI没那么精确，反而更有用” 宁诺执行校长在这场顶会给出反潮流答案"
+  },
+  {
+   "id": "b420ee0d-ea31-4169-b527-1c1fa355865d",
+   "kind": "news",
+   "title": "UNNC and the University of Surrey launch joint laboratory",
+   "date": "2026-12-11",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=b420ee0d-ea31-4169-b527-1c1fa355865d&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/UNNC-and-the-University-of-Surrey-launch-joint-laboratory.xf3d91121.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "宁诺与萨里大学联合实验室揭牌，聚焦下一代互联技术"
+  },
+  {
    "id": "netease-unnc-1v6qice",
    "kind": "news",
    "title": "“当AI没那么精确，反而更有用” 宁诺执行校长在这场顶会给出反潮流答案",
@@ -37,6 +84,18 @@
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
+  },
+  {
+   "id": "814652b7-3786-45e9-adf5-04b400af0a94",
+   "kind": "news",
+   "title": "Global Scholars Gather at UNNC for ICDSEC 2026",
+   "date": "2026-12-10",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=814652b7-3786-45e9-adf5-04b400af0a94&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/ICDSEC-2026.xb50016b3.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "中外学者齐聚宁诺，共探边缘计算与数据科学前沿"
   },
   {
    "id": "netease-unnc-ynpjv3",
@@ -410,10 +469,10 @@
    "kind": "news",
    "title": "UNNC Students Win First Prize in the Hardware Track at the INTERCITY HACK Hangzhou–Ningbo–Wenzhou Hackathon",
    "date": "2026-11-04",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=2679487e-57ff-4b8d-b19b-3634c32f2245&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/INTERCITY-HACK-Hangzhou–Ningbo–Wenzhou-Hackathon3.x76d394ef.jpg",
-   "source": "campus-news",
+   "organiser": "Faculty of Science and Engineering",
+   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=2679487e-57ff-4b8d-b19b-3634c32f2245&language=en-GB",
+   "image": "",
+   "source": "fse-news",
    "lang": "en",
    "titleZh": "宁诺学子获杭甬温三城黑客松AI+硬件赛道一等奖，一盏台灯实现5种智能交互"
   },
@@ -445,10 +504,10 @@
    "kind": "news",
    "title": "UNNC Hosts IHCI 2026: 200+ Global Scholars Explore Human-Centred AI",
    "date": "2026-11-03",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=ea78379c-8013-4e35-9249-bd554594c752&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/IHCI-2026.x212a75e3.jpg",
-   "source": "campus-news",
+   "organiser": "Faculty of Science and Engineering",
+   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=ea78379c-8013-4e35-9249-bd554594c752&language=en-GB",
+   "image": "",
+   "source": "fse-news",
    "lang": "en",
    "titleZh": "宁诺举办第十八届智能人机交互国际会议，200余位全球学者共探“人本智能”"
   },
@@ -495,20 +554,7 @@
    "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=55422558-cf48-4aeb-ac2c-be44507c567e&language=en-GB",
    "image": "https://www.nottingham.edu.cn/image-library/Press-release/261027Zhejiang-Initiative-launched-at-UNNC/Zhejiang-Initiative-launched-at-UNNC-image4.x2326eb79.jpg",
    "source": "news",
-   "lang": "en",
-   "titleZh": "《浙江倡议》重磅发布！宁诺深度参与，加速联合国可持续发展目标落地"
-  },
-  {
-   "id": "b978e42e-f59e-4543-9ef2-1c7bc565d543",
-   "kind": "news",
-   "title": "Design Studio 3A Students Explore the Future of Qushan Island Through Fieldwork",
-   "date": "2026-10-27",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=b978e42e-f59e-4543-9ef2-1c7bc565d543&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/Qushan-Island-Exploration.xee1cb361.jpg",
-   "source": "campus-news",
-   "lang": "en",
-   "titleZh": "Design Studio 3A 学生通过实地考察探索衢山岛的未来"
+   "lang": "en"
   },
   {
    "id": "netease-unnc-15y1rim",
@@ -531,17 +577,6 @@
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
-  },
-  {
-   "id": "31fcc94e-d81a-4ea0-9b0d-bdee708283d2",
-   "kind": "news",
-   "title": "Record number of UNNC scholars recognised among the World’s Top 2% Scientists",
-   "date": "2026-10-22",
-   "organiser": "UNNC News",
-   "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=31fcc94e-d81a-4ea0-9b0d-bdee708283d2&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Press-release/20261022-The-Worlds-Top-2-Scientists/The-World's-Top-2-Scientists.jpg.xd1f2ba58.jpg",
-   "source": "news",
-   "lang": "en"
   },
   {
    "id": "netease-unnc-1ped0f6",
@@ -567,18 +602,6 @@
    "titleZh": "省赛捷报！宁诺理工34支队伍在数学建模竞赛中斩获佳绩，背后有这支“导师团”"
   },
   {
-   "id": "ddc78870-8ebc-4977-8a63-0f6404aac248",
-   "kind": "news",
-   "title": "UNNC Hosts Premier International Engineering Vibration Conference in China for the First Time",
-   "date": "2026-10-20",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=ddc78870-8ebc-4977-8a63-0f6404aac248&language=en-GB",
-   "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "院士领衔、全球学者云集：这场工程振动国际大会首次来华，为何选择宁诺？"
-  },
-  {
    "id": "netease-unnc-1jd6i98",
    "kind": "news",
    "title": "这场国际大会首次来华，云集300多位专家及院士，就在宁诺",
@@ -587,51 +610,6 @@
    "url": "https://www.163.com/dy/article/L9MVGQ9F05369NFG.html",
    "image": "",
    "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
-   "id": "netease-unnc-4s03we",
-   "kind": "news",
-   "title": "北大、上交、新国立等名校都来宁诺了！百余位院校代表面对面聊“双轨升学”",
-   "date": "2026-10-19",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L9KK2UQ005369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
-   "id": "61d38bd6-130b-4763-80bd-e3619bb7e944",
-   "kind": "news",
-   "title": "FoSE Liberal Arts Workshop: A Guqin Concert Bridging Science and Tradition",
-   "date": "2026-10-14",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=61d38bd6-130b-4763-80bd-e3619bb7e944&language=en-GB",
-   "image": "",
-   "source": "fse-news",
-   "lang": "en"
-  },
-  {
-   "id": "941bca55-459b-4c11-82bf-3b9547c02fdd",
-   "kind": "news",
-   "title": "UNNC PhD students win awards for sensor research",
-   "date": "2026-10-13",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=941bca55-459b-4c11-82bf-3b9547c02fdd&language=en-GB",
-   "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "聚焦生物交叉研究，宁诺理工博士生在宁波研究生学术节中脱颖而出"
-  },
-  {
-   "id": "3fc0c26c-9d10-4404-8d45-a5990a7824a0",
-   "kind": "news",
-   "title": "国赛三等奖！宁诺理工学院本科生团队在全国大学生化工设计竞赛中斩获佳绩",
-   "date": "2026-10-08",
-   "organiser": "理工学院",
-   "url": "https://www.nottingham.edu.cn/cn/science-engineering/news/article.aspx?id=3fc0c26c-9d10-4404-8d45-a5990a7824a0&language=zh",
-   "image": "",
-   "source": "cn-fse-news",
    "lang": "zh"
   },
   {
