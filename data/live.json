@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T12:54:23.470Z",
+ "updatedAt": "2026-12-17T08:50:32.788Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -16,6 +16,18 @@
   }
  ],
  "news": [
+  {
+   "id": "4d877e43-a20f-4cbd-bffe-a890b8b2b932",
+   "kind": "news",
+   "title": "Nottingham Global Case Centre (NGCC) recognised as provincial and municipal think tank",
+   "date": "2026-12-16",
+   "organiser": "UNNC News",
+   "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=4d877e43-a20f-4cbd-bffe-a890b8b2b932&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Press-release/20261216Nottingham-Global-Case-Centre-NGCC/Nottingham-Global-Case-Centre-NGCC-image1.x439aa710.png",
+   "source": "news",
+   "lang": "en",
+   "titleZh": "宁波诺丁汉大学全球案例中心入选省、市级智库名单"
+  },
   {
    "id": "netease-unnc-1tg2621",
    "kind": "news",
@@ -531,8 +543,7 @@
    "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=f75343bb-8c1a-4bb2-8e52-5796e0b4e078&language=en-GB",
    "image": "https://www.nottingham.edu.cn/image-library/Press-release/20261030British-Council-sign-strategic-partnership/UNNC-signs-strategic-partnership-with-British-Council-image1.xec8209d4.jpg",
    "source": "news",
-   "lang": "en",
-   "titleZh": "重量级合作+1！中国首个雅思官方教师培训体系高阶版将落地宁诺"
+   "lang": "en"
   },
   {
    "id": "netease-unnc-43o4gz",
@@ -544,17 +555,6 @@
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
-  },
-  {
-   "id": "55422558-cf48-4aeb-ac2c-be44507c567e",
-   "kind": "news",
-   "title": "Zhejiang Initiative launched at UNNC to turn Asia-Pacific sustainability ambitions into action",
-   "date": "2026-10-27",
-   "organiser": "UNNC News",
-   "url": "https://www.nottingham.edu.cn/en/Press-Release/News-Article.aspx?id=55422558-cf48-4aeb-ac2c-be44507c567e&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Press-release/261027Zhejiang-Initiative-launched-at-UNNC/Zhejiang-Initiative-launched-at-UNNC-image4.x2326eb79.jpg",
-   "source": "news",
-   "lang": "en"
   },
   {
    "id": "netease-unnc-15y1rim",
