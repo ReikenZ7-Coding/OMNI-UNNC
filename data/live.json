@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T08:50:32.788Z",
+ "updatedAt": "2026-12-18T11:12:52.249Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -11,6 +11,18 @@
    "organiser": "Faculty of Science and Engineering",
    "url": "https://www.nottingham.edu.cn/en/science-engineering/Events/Event.aspx?id=650acb1d-25ab-43fc-a5bd-1e2c2aac61e3&language=en-GB",
    "image": "https://www.nottingham.edu.cn/image-library/Department-Events/Engineering/3rd-Loctek-UoN-Campus-Innovation-Design-Competition-thumbnail.x7e0798ed.jpg",
+   "source": "fse-events",
+   "lang": "en"
+  },
+  {
+   "id": "6cd817c3-5b7e-4fb4-abfa-8c7317a2b1ca",
+   "title": "Workshop on Partial Differential Equations",
+   "start": "2027-01-04T00:00",
+   "end": "2027-01-05T23:59",
+   "location": "University of Nottingham Ningbo China",
+   "organiser": "Faculty of Science and Engineering",
+   "url": "https://www.nottingham.edu.cn/en/science-engineering/Events/Event.aspx?id=6cd817c3-5b7e-4fb4-abfa-8c7317a2b1ca&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-Events/Engineering/PDE-Workshop-2027.x09147cae.jpg",
    "source": "fse-events",
    "lang": "en"
   }
