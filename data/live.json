@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T11:12:52.249Z",
+ "updatedAt": "2026-12-18T16:56:12.634Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -28,6 +28,17 @@
   }
  ],
  "news": [
+  {
+   "id": "netease-unnc-qitann",
+   "kind": "news",
+   "title": "在AI时代回答“培养什么样的人” 这场校长大会在宁诺举行",
+   "date": "2026-12-18",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LEF2HK2J05369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
   {
    "id": "4d877e43-a20f-4cbd-bffe-a890b8b2b932",
    "kind": "news",
@@ -612,17 +623,6 @@
    "source": "fse-news",
    "lang": "en",
    "titleZh": "省赛捷报！宁诺理工34支队伍在数学建模竞赛中斩获佳绩，背后有这支“导师团”"
-  },
-  {
-   "id": "netease-unnc-1jd6i98",
-   "kind": "news",
-   "title": "这场国际大会首次来华，云集300多位专家及院士，就在宁诺",
-   "date": "2026-10-20",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L9MVGQ9F05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
   },
   {
    "id": "edaaefc7-5ff9-4ccf-9762-f5ed84251599",
