@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T16:56:12.634Z",
+ "updatedAt": "2026-12-21T18:52:18.446Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -28,6 +28,17 @@
   }
  ],
  "news": [
+  {
+   "id": "netease-unnc-106r9yc",
+   "kind": "news",
+   "title": "那些没写进简历的事，也值得庆祝！（文末有奖）",
+   "date": "2026-12-21",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LEMQ8GFG05369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
   {
    "id": "netease-unnc-qitann",
    "kind": "news",
@@ -597,17 +608,6 @@
    "date": "2026-10-23",
    "organiser": "宁波诺丁汉大学 · 网易号",
    "url": "https://www.163.com/dy/article/L9UTVMCI05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
-   "id": "netease-unnc-1ped0f6",
-   "kind": "news",
-   "title": "近百人次上榜！“全球前2%顶尖科学家”榜单发布，宁诺人数创新高",
-   "date": "2026-10-22",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L9RR3URT05369NFG.html",
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
