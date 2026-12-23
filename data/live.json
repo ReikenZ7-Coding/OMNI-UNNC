@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T08:42:19.058Z",
+ "updatedAt": "2026-12-23T16:30:28.984Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -39,6 +39,17 @@
    "source": "campus-news",
    "lang": "en",
    "titleZh": "国际知名学者赵强福教授到访宁诺，共探AI与眼动追踪前沿"
+  },
+  {
+   "id": "netease-unnc-1pxn3fu",
+   "kind": "news",
+   "title": "宁诺校友李昊霖——与邓亚萍同台PK的北大博雅博士后",
+   "date": "2026-12-23",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LERVFMM205369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
   },
   {
    "id": "784b5fc5-578a-4e81-a9c9-3cc27938e71c",
@@ -536,17 +547,6 @@
    "titleZh": "宁诺这堂 \"赚到真钱\" 的课，让学生跑出创新创业“加速度”"
   },
   {
-   "id": "2679487e-57ff-4b8d-b19b-3634c32f2245",
-   "kind": "news",
-   "title": "宁诺学子获杭甬温三城黑客松AI+硬件赛道一等奖，一盏台灯实现5种智能交互",
-   "date": "2026-11-04",
-   "organiser": "理工学院",
-   "url": "https://www.nottingham.edu.cn/cn/science-engineering/news/article.aspx?id=2679487e-57ff-4b8d-b19b-3634c32f2245&language=zh",
-   "image": "",
-   "source": "cn-fse-news",
-   "lang": "zh"
-  },
-  {
    "id": "netease-unnc-1cozdpv",
    "kind": "news",
    "title": "宁诺这堂 \"赚到真钱\" 的课，让学生跑出创新创业“加速度”",
@@ -609,17 +609,6 @@
    "date": "2026-10-27",
    "organiser": "宁波诺丁汉大学 · 网易号",
    "url": "https://www.163.com/dy/article/LA8K4I1C05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
-   "id": "netease-unnc-3effd4",
-   "kind": "news",
-   "title": "废料爆改！宁诺本科生参与企业研发项目，作品获金奖",
-   "date": "2026-10-23",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/L9UTVMCI05369NFG.html",
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
