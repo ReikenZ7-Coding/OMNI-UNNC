@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:52:18.446Z",
+ "updatedAt": "2026-12-23T08:42:19.058Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -28,6 +28,42 @@
   }
  ],
  "news": [
+  {
+   "id": "6d26d048-c87c-4884-951b-b689c92308b1",
+   "kind": "news",
+   "title": "Professor Qiangfu Zhao visits UNNC Computer Vision and Intelligent Perception Lab",
+   "date": "2026-12-23",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=6d26d048-c87c-4884-951b-b689c92308b1&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/Foreign-Fellow-of-the-Engineering-Academy-of-Japan-Visits-UNNC-Computer-Vision-and-Intelligent-Perception-Lab1.x8da8fb04.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "国际知名学者赵强福教授到访宁诺，共探AI与眼动追踪前沿"
+  },
+  {
+   "id": "784b5fc5-578a-4e81-a9c9-3cc27938e71c",
+   "kind": "news",
+   "title": "Connecting Research,Industry and Innovation: UNNC Hosts its Third FoSE RKE Conference",
+   "date": "2026-12-22",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=784b5fc5-578a-4e81-a9c9-3cc27938e71c&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/UNNC-Hosts-its-Third-FoSE-RKE-Conference1.x9b28fca6.jpg",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "聚科研之力，启创新未来｜宁波诺丁汉大学理工学院第三届科研与知识交流大会举行"
+  },
+  {
+   "id": "257e515b-2f9d-4011-a690-794cbd83a46e",
+   "kind": "news",
+   "title": "Four UNNC scholars selected as Provincial and Municipal Technology Vice Presidents",
+   "date": "2026-12-21",
+   "organiser": "UNNC Faculty news",
+   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=257e515b-2f9d-4011-a690-794cbd83a46e&language=en-GB",
+   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/Provincial-and-Municipal-Technology-Vice-Presidents.x849a51a6.png",
+   "source": "campus-news",
+   "lang": "en",
+   "titleZh": "实力拉满！宁诺4位学者入选省、市级 “科技副总”"
+  },
   {
    "id": "netease-unnc-106r9yc",
    "kind": "news",
@@ -352,17 +388,6 @@
    "lang": "zh"
   },
   {
-   "id": "4db210fa-0715-4d1c-992a-a51a2e7de986",
-   "kind": "news",
-   "title": "[Invitation] UNNC 9th Postgraduate Research Conference",
-   "date": "2026-11-24",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=4db210fa-0715-4d1c-992a-a51a2e7de986&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/GraduateSchool/2026news/KV2026-portal.xfeceb3c1.jpg",
-   "source": "campus-news",
-   "lang": "en"
-  },
-  {
    "id": "e3f20f3a-ab15-4133-bbc1-102f48acd72a",
    "kind": "news",
    "title": "One room, two global standards: UNNC unveils its Dolby Atmos & DCI Production Studio",
@@ -469,10 +494,10 @@
    "kind": "news",
    "title": "From Curiosity to Capability: FoSE hosts third UG & PGT Research Showcase",
    "date": "2026-11-12",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=ee0a3cbb-dcc8-4352-9dde-05c0e2f2603f&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/third-UG-PGT-Research-Showcase1.x72dc1b07.jpg",
-   "source": "campus-news",
+   "organiser": "Faculty of Science and Engineering",
+   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=ee0a3cbb-dcc8-4352-9dde-05c0e2f2603f&language=en-GB",
+   "image": "",
+   "source": "fse-news",
    "lang": "en",
    "titleZh": "AI导航、医疗大模型、航空燃料……宁诺理工580名学生的科研首秀，藏着应对未来挑战的答案"
   },
@@ -513,14 +538,13 @@
   {
    "id": "2679487e-57ff-4b8d-b19b-3634c32f2245",
    "kind": "news",
-   "title": "UNNC Students Win First Prize in the Hardware Track at the INTERCITY HACK Hangzhou–Ningbo–Wenzhou Hackathon",
+   "title": "宁诺学子获杭甬温三城黑客松AI+硬件赛道一等奖，一盏台灯实现5种智能交互",
    "date": "2026-11-04",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=2679487e-57ff-4b8d-b19b-3634c32f2245&language=en-GB",
+   "organiser": "理工学院",
+   "url": "https://www.nottingham.edu.cn/cn/science-engineering/news/article.aspx?id=2679487e-57ff-4b8d-b19b-3634c32f2245&language=zh",
    "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "宁诺学子获杭甬温三城黑客松AI+硬件赛道一等奖，一盏台灯实现5种智能交互"
+   "source": "cn-fse-news",
+   "lang": "zh"
   },
   {
    "id": "netease-unnc-1cozdpv",
@@ -544,18 +568,6 @@
    "source": "news",
    "lang": "en",
    "titleZh": "一根麦秆也能助力飞机“加油”？ 宁诺学子研究登上权威期刊"
-  },
-  {
-   "id": "ea78379c-8013-4e35-9249-bd554594c752",
-   "kind": "news",
-   "title": "UNNC Hosts IHCI 2026: 200+ Global Scholars Explore Human-Centred AI",
-   "date": "2026-11-03",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=ea78379c-8013-4e35-9249-bd554594c752&language=en-GB",
-   "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "宁诺举办第十八届智能人机交互国际会议，200余位全球学者共探“人本智能”"
   },
   {
    "id": "netease-unnc-1pfeonz",
@@ -611,18 +623,6 @@
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
-  },
-  {
-   "id": "c1a3b5aa-b8e0-4759-8065-4ffaf5fe0661",
-   "kind": "news",
-   "title": "34 FoSE UG student teams awarded in mathematical modeling contest",
-   "date": "2026-10-21",
-   "organiser": "Faculty of Science and Engineering",
-   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=c1a3b5aa-b8e0-4759-8065-4ffaf5fe0661&language=en-GB",
-   "image": "",
-   "source": "fse-news",
-   "lang": "en",
-   "titleZh": "省赛捷报！宁诺理工34支队伍在数学建模竞赛中斩获佳绩，背后有这支“导师团”"
   },
   {
    "id": "edaaefc7-5ff9-4ccf-9762-f5ed84251599",
@@ -1073,6 +1073,50 @@
   }
  ],
  "feeds": [
+  {
+   "id": "fleb4mf",
+   "kind": "notice",
+   "title": "Associate Professor/Assistant Professor in Pharmacology (184804)",
+   "date": "2026-12-23",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184804",
+   "organiser": "UNNC jobs (academic)",
+   "topic": "careers",
+   "via": "web",
+   "source": "feed-unnc-jobs-academic"
+  },
+  {
+   "id": "fl4bixg",
+   "kind": "notice",
+   "title": "Associate Professor/Assistant Professor (Teaching and Learning) in Pharmacology (184805)",
+   "date": "2026-12-23",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184805",
+   "organiser": "UNNC jobs (academic)",
+   "topic": "careers",
+   "via": "web",
+   "source": "feed-unnc-jobs-academic"
+  },
+  {
+   "id": "flyac0d",
+   "kind": "notice",
+   "title": "Assistant/Associate Professor in Bioinformatics (184806)",
+   "date": "2026-12-23",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184806",
+   "organiser": "UNNC jobs (academic)",
+   "topic": "careers",
+   "via": "web",
+   "source": "feed-unnc-jobs-academic"
+  },
+  {
+   "id": "fkju08f",
+   "kind": "notice",
+   "title": "Assistant Professor in International Higher Education (184783)",
+   "date": "2026-12-08",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184783",
+   "organiser": "UNNC jobs (academic)",
+   "topic": "careers",
+   "via": "web",
+   "source": "feed-unnc-jobs-academic"
+  },
   {
    "id": "fl3t7md",
    "kind": "notice",
