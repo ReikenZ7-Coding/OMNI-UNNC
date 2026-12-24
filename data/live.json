@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:30:28.984Z",
+ "updatedAt": "2026-12-24T16:23:27.772Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -28,6 +28,17 @@
   }
  ],
  "news": [
+  {
+   "id": "netease-unnc-1nuu6vv",
+   "kind": "news",
+   "title": "不是？？谁把UNNC做成游戏了啊？！",
+   "date": "2026-12-24",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LEUI41CQ05369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
   {
    "id": "6d26d048-c87c-4884-951b-b689c92308b1",
    "kind": "news",
@@ -598,17 +609,6 @@
    "date": "2026-10-30",
    "organiser": "宁波诺丁汉大学 · 网易号",
    "url": "https://www.163.com/dy/article/LAH41G9L05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
-   "id": "netease-unnc-15y1rim",
-   "kind": "news",
-   "title": "《浙江倡议》重磅发布！宁诺深度参与，加速联合国可持续发展目标落地",
-   "date": "2026-10-27",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/LA8K4I1C05369NFG.html",
    "image": "",
    "source": "netease-unnc",
    "lang": "zh"
