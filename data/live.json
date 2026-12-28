@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:51:18.916Z",
+ "updatedAt": "2026-12-28T19:58:24.297Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -28,6 +28,17 @@
   }
  ],
  "news": [
+  {
+   "id": "netease-unnc-11tph9q",
+   "kind": "news",
+   "title": "宁波诺丁汉大学携手smart汽车摘得联合国大学这项最高奖",
+   "date": "2026-12-28",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LF8Q9DM005369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
   {
    "id": "netease-unnc-1nuu6vv",
    "kind": "news",
@@ -602,17 +613,6 @@
    "lang": "en"
   },
   {
-   "id": "netease-unnc-43o4gz",
-   "kind": "news",
-   "title": "重量级合作+1！中国首个雅思官方教师培训体系高阶版将落地宁诺",
-   "date": "2026-10-30",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/LAH41G9L05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
-  },
-  {
    "id": "edaaefc7-5ff9-4ccf-9762-f5ed84251599",
    "kind": "news",
    "title": "2026 Summer School in Mathematical Economics & Financial Econometrics Concludes Successfully",
@@ -1062,99 +1062,99 @@
  ],
  "feeds": [
   {
-   "id": "f1pogxo8",
+   "id": "fleb4mf",
    "kind": "notice",
    "title": "Associate Professor/Assistant Professor in Pharmacology (184804)",
    "date": "2026-12-23",
-   "url": "https://jobs.nottingham.ac.uk//rss/click.aspx?ref=184804",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184804",
    "organiser": "UNNC jobs (academic)",
    "topic": "careers",
    "via": "web",
    "source": "feed-unnc-jobs-academic"
   },
   {
-   "id": "f1pygjd7",
+   "id": "fl4bixg",
    "kind": "notice",
    "title": "Associate Professor/Assistant Professor (Teaching and Learning) in Pharmacology (184805)",
    "date": "2026-12-23",
-   "url": "https://jobs.nottingham.ac.uk//rss/click.aspx?ref=184805",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184805",
    "organiser": "UNNC jobs (academic)",
    "topic": "careers",
    "via": "web",
    "source": "feed-unnc-jobs-academic"
   },
   {
-   "id": "f1q8g526",
+   "id": "flyac0d",
    "kind": "notice",
    "title": "Assistant/Associate Professor in Bioinformatics (184806)",
    "date": "2026-12-23",
-   "url": "https://jobs.nottingham.ac.uk//rss/click.aspx?ref=184806",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184806",
    "organiser": "UNNC jobs (academic)",
    "topic": "careers",
    "via": "web",
    "source": "feed-unnc-jobs-academic"
   },
   {
-   "id": "fximekg",
+   "id": "fkju08f",
    "kind": "notice",
    "title": "Assistant Professor in International Higher Education (184783)",
    "date": "2026-12-08",
-   "url": "https://jobs.nottingham.ac.uk//rss/click.aspx?ref=184783",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184783",
    "organiser": "UNNC jobs (academic)",
    "topic": "careers",
    "via": "web",
    "source": "feed-unnc-jobs-academic"
   },
   {
-   "id": "fy2llye",
+   "id": "fl3t7md",
    "kind": "notice",
    "title": "Teaching Fellow in Computer Science (184781)",
    "date": "2026-12-01",
-   "url": "https://jobs.nottingham.ac.uk//rss/click.aspx?ref=184781",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184781",
    "organiser": "UNNC jobs (academic)",
    "topic": "careers",
    "via": "web",
    "source": "feed-unnc-jobs-academic"
   },
   {
-   "id": "f12jonr5",
+   "id": "f1knf8ia",
    "kind": "notice",
    "title": "Associate Professor in Computer Science (184771)",
    "date": "2026-11-27",
-   "url": "https://jobs.nottingham.ac.uk//rss/click.aspx?ref=184771",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184771",
    "organiser": "UNNC jobs (academic)",
    "topic": "careers",
    "via": "web",
    "source": "feed-unnc-jobs-academic"
   },
   {
-   "id": "f12trey3",
+   "id": "f1i5fnrk",
    "kind": "notice",
    "title": "Assistant Professor in Computer Science (184764)",
    "date": "2026-11-19",
-   "url": "https://jobs.nottingham.ac.uk//rss/click.aspx?ref=184764",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184764",
    "organiser": "UNNC jobs (academic)",
    "topic": "careers",
    "via": "web",
    "source": "feed-unnc-jobs-academic"
   },
   {
-   "id": "f11fjxzb",
+   "id": "f1lrjya4",
    "kind": "notice",
    "title": "Assistant Professor in Applied Mathematics/Statistics (184759)",
    "date": "2026-11-18",
-   "url": "https://jobs.nottingham.ac.uk//rss/click.aspx?ref=184759",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184759",
    "organiser": "UNNC jobs (academic)",
    "topic": "careers",
    "via": "web",
    "source": "feed-unnc-jobs-academic"
   },
   {
-   "id": "fz7q9xi",
+   "id": "f1nzdmbx",
    "kind": "notice",
    "title": "Head of School, School of Health and Life Sciences (184745)",
    "date": "2026-11-06",
-   "url": "https://jobs.nottingham.ac.uk//rss/click.aspx?ref=184745",
+   "url": "https://jobs.nottingham.ac.uk/rss/click.aspx?ref=184745",
    "organiser": "UNNC jobs (academic)",
    "topic": "careers",
    "via": "web",
