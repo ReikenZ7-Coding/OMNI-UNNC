@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T10:04:31.190Z",
+ "updatedAt": "2026-12-28T08:51:18.916Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -343,14 +343,13 @@
   {
    "id": "a6998718-17dd-40b4-948c-b1165e1cad53",
    "kind": "news",
-   "title": "Field Trip Summary for ABEE4083 Eco- and Smart Cities",
+   "title": "ABEE4083 生态与智慧城市课程实地考察总结",
    "date": "2026-11-27",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=a6998718-17dd-40b4-948c-b1165e1cad53&language=en-GB",
+   "organiser": "宁诺校园新闻",
+   "url": "https://www.nottingham.edu.cn/cn/university-life/News/Article.aspx?id=a6998718-17dd-40b4-948c-b1165e1cad53&language=zh",
    "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/PGT-Urbanism-1.x63ea2da4.jpg",
-   "source": "campus-news",
-   "lang": "en",
-   "titleZh": "ABEE4083 生态与智慧城市课程实地考察总结"
+   "source": "cn-campus-news",
+   "lang": "zh"
   },
   {
    "id": "netease-unnc-x97xb",
@@ -391,10 +390,10 @@
    "kind": "news",
    "title": "UNNC hold the 2nd International Symposium on Three-Phase Flow Modelling and Simulation",
    "date": "2026-11-25",
-   "organiser": "UNNC Faculty news",
-   "url": "https://www.nottingham.edu.cn/en/university-life/News/Article.aspx?id=5d7f68ad-d9b1-4cbc-b4ae-662a1a75a6fe&language=en-GB",
-   "image": "https://www.nottingham.edu.cn/image-library/Department-News/Engineering/TPFMS-2026-1.x74d9abf2.jpg",
-   "source": "campus-news",
+   "organiser": "Faculty of Science and Engineering",
+   "url": "https://www.nottingham.edu.cn/en/science-engineering/news/article.aspx?id=5d7f68ad-d9b1-4cbc-b4ae-662a1a75a6fe&language=en-GB",
+   "image": "",
+   "source": "fse-news",
    "lang": "en",
    "titleZh": "中德荷法多国学者齐聚宁诺，第二届三相流建模与仿真国际研讨会（TPFMS 2026）成功举办"
   },
