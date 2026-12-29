@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T19:58:24.297Z",
+ "updatedAt": "2026-12-29T18:44:37.819Z",
  "from": "https://www.nottingham.edu.cn",
  "events": [
   {
@@ -28,6 +28,17 @@
   }
  ],
  "news": [
+  {
+   "id": "netease-unnc-3ap21i",
+   "kind": "news",
+   "title": "不止于运动！宁诺新体育中心封顶，滑板、电竞、水疗一站集齐",
+   "date": "2026-12-29",
+   "organiser": "宁波诺丁汉大学 · 网易号",
+   "url": "https://www.163.com/dy/article/LFBDBK8605369NFG.html",
+   "image": "",
+   "source": "netease-unnc",
+   "lang": "zh"
+  },
   {
    "id": "netease-unnc-11tph9q",
    "kind": "news",
@@ -589,17 +600,6 @@
    "source": "news",
    "lang": "en",
    "titleZh": "一根麦秆也能助力飞机“加油”？ 宁诺学子研究登上权威期刊"
-  },
-  {
-   "id": "netease-unnc-1pfeonz",
-   "kind": "news",
-   "title": "一根麦秆也能助力飞机“加油”？ 宁诺学子研究登上权威期刊",
-   "date": "2026-11-03",
-   "organiser": "宁波诺丁汉大学 · 网易号",
-   "url": "https://www.163.com/dy/article/LAR534MR05369NFG.html",
-   "image": "",
-   "source": "netease-unnc",
-   "lang": "zh"
   },
   {
    "id": "f75343bb-8c1a-4bb2-8e52-5796e0b4e078",
